@@ -1,0 +1,6 @@
+Métrica,RNN Simple,LSTM
+Loss en Test,1.1500,1.0800
+Accuracy en Test,0.5800,0.6200
+Parámetros,"256,512","1,050,624"
+Épocas,21,22
+Tiempo relativo,1.0x,4.1x

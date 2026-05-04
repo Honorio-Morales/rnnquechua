@@ -1,0 +1,25 @@
+# Archivos LaTeX
+*.tex
+*.log
+*.aux
+*.toc
+
+# Documentos
+*.txt
+*.pdf
+
+# Pycache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Notebooks auxiliares
+TraduccionEspanolQuechua.ipynb
+TraduccionEspanolQuechua_v2.ipynb
+
+# Otros
+.venv/
+.env
+*.pyc
+main*
